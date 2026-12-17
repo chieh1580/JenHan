@@ -1,0 +1,8 @@
+/superdm2026 https://jhenhan-woju.netlify.app/ 200
+/superdm2026/* https://jhenhan-woju.netlify.app/:splat 200
+/superdm2027 https://jhenhan-qingsong.netlify.app/ 200
+/superdm2027/* https://jhenhan-qingsong.netlify.app/:splat 200
+/data https://zhongli-sports-park.netlify.app/ 200
+/data/* https://zhongli-sports-park.netlify.app/:splat 200
+/arena https://fh-arena-gateway.netlify.app/ 200
+/arena/* https://fh-arena-gateway.netlify.app/:splat 200
