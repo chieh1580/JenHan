@@ -6,4 +6,4 @@ export default (request) => {
   return Response.redirect(url, 301);
 };
 
-export const config = { path: ["/superdm2026", "/superdm2027", "/data", "/arena"] };
+export const config = { path: ["/superdm2026", "/superdm2027", "/data"] };
