@@ -1,0 +1,22 @@
+@font-face{
+  font-family:"Huninn";
+  src:url("/assets/fonts/Huninn-Regular.ttf") format("truetype");
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+}
+:root{--rounded:"Huninn","jf open 粉圓","Arial Rounded MT Bold",sans-serif;--serif:var(--rounded)}
+body,body *{font-family:var(--rounded)!important}
+header .row{height:104px}
+header .logo{display:flex;width:94px;min-width:94px;line-height:1;letter-spacing:0;padding:4px 0}
+header .logo img{display:block;width:88px;height:88px;object-fit:contain}
+html{scroll-padding-top:105px}
+.sales-dialog{position:fixed;width:min(1200px,96vw);max-width:96vw;max-height:90svh;padding:0;border:0;background:transparent;color:white;overflow:visible;box-shadow:0 12px 70px #0008}
+.sales-dialog::backdrop{background:#04100fed}
+.sales-dialog video{display:block;width:100%;height:auto;max-height:90svh;aspect-ratio:16/9;object-fit:contain;background:#000}
+.sales-dialog .video-close{position:absolute;top:12px;right:12px;z-index:2;display:grid;place-items:center;width:40px;height:40px;padding:0;border:1px solid #fff8;border-radius:50%;background:#071a16bd;color:#fff;font-size:27px;line-height:1;white-space:nowrap}
+.sales-dialog .video-close:hover{background:#000}
+.sales-dialog .video-error{position:absolute;left:12px;bottom:62px;padding:10px;background:#071a16e8;color:white;font-size:14px}
+.sales-dialog .video-error[hidden]{display:none}
+@media(max-width:900px){header .row{height:80px}header .logo{width:68px;min-width:68px}header .logo img{width:66px;height:66px}html{scroll-padding-top:81px}}
+@media(max-width:720px){.sales-dialog{width:96vw;max-width:96vw;max-height:88svh;padding:0;border:0}.sales-dialog video{max-height:88svh}.sales-dialog .video-close{width:34px;height:34px;top:8px;right:8px;font-size:23px}}
